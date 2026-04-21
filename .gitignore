@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Simulator outputs
+*.vvp
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+*.out
+*.log
+
+# Generated side-channel datasets and plots
+scripts/data/
+scripts/plots*/
+data/
+
+# Local build/scratch directories
+build/
+tmp/
+temp/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
